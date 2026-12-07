@@ -263,32 +263,6 @@ const menuItems: MenuItem[] = [
     ),
   },
   {
-    title: 'Signora Rizzo’s Fluffy Homemade Biscuits',
-    media: {
-      kind: 'image',
-      src: '/biscuit.png',
-      alt: 'Biscuit',
-    },
-    description: (
-      <>
-        <p className="text-lg text-lime-800 mt-4 font-bold">
-          Fluffy, buttery biscuits that melt in your mouth. Hand rolled and cut
-          the old fashioned way.
-        </p>
-        <p className="mt-4">
-          <b>Directions:</b>
-          Store in freezer. Thaw and eat!
-        </p>
-        <p className="text-lg text-red-600 mt-4 font-bold">
-          Only quality ingredients!!!!
-        </p>
-        <p className="mt-2">
-          Flour, butter, yogurt, salt, eggs, baking powder, baking soda.
-        </p>
-      </>
-    ),
-  },
-  {
     title: 'Signora Rizzo’s Garlic Bratwurst cooked with Carmelized Onions',
     media: {
       kind: 'image',
