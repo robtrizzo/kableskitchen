@@ -36,7 +36,7 @@ export default async function Page() {
             <p
               className={`text-xl ${edu_vic_wa_nt_beginner.className} mt-2 text-center font-semibold italic`}
             >
-              Entrees: $17, Meat Side Dishes: $10, Cakes: $5
+              Entrees: $17, Meat Side Dishes: $10, Cakes: $6
             </p>
             <p
               className={`text-xl text-red-500 mt-2 text-center font-semibold italic`}
@@ -436,6 +436,64 @@ const menuItems: MenuItem[] = [
     ),
   },
   {
+    title: 'Signora Rizzo’s Carrot Ginger Soup',
+    media: {
+      kind: 'image',
+      src: '/carrotginger.png',
+      alt: 'Carrot Ginger Soup',
+    },
+    description: (
+      <>
+        <p className="text-lg text-lime-800 mt-4 font-bold">
+          Comforting homemade soup brimming with flavor and packed with
+          nutrition. Serve warm plain, or if desired, top with pumpkin seeds,
+          fresh herbs, and/or sour cream.
+        </p>
+        <p className="mt-4">
+          <b>Directions:</b> Thaw. Microwave until warm. Or heat in 350 degree
+          oven covered for about 15 minutes. You can microwave from frozen- just
+          takes longer.
+        </p>
+        <p className="text-lg text-red-600 mt-4 font-bold">
+          Only quality ingredients!!!!
+        </p>
+        <p>
+          Vegetable broth (onions, carrots, celery, garlic, tomatoes), carrots,
+          coconut milk, onions, garlic, olive oil, ginger, apple cider vinegar,
+          turmeric, salt, pepper.
+        </p>
+      </>
+    ),
+  },
+  {
+    title: 'Kable’s Yeasty Dinner Rolls ($25 for a dozen)',
+    media: {
+      kind: 'image',
+      src: '/dinnerroll.png',
+      alt: 'Dinner Rolls',
+    },
+    description: (
+      <>
+        <p className="text-lg text-lime-800 mt-4 font-bold">
+          Yeasty, pillowy goodness just like grandma used to make! What’s
+          better- the smell or taste? Definitely taste!
+        </p>
+        <p className="text-lg text-lime-800 mt-4 font-bold">
+          Hand Made in Kable’s Kitchen
+        </p>
+        <p className="mt-4">
+          <b>Directions:</b> Thaw overnight in the refrigerator. Brush a little
+          butter on top. Bake covered in foil at 350 degrees F for 10-15
+          minutes. Serve!
+        </p>
+        <p className="text-lg text-red-600 mt-4 font-bold">
+          Only quality ingredients!!!!
+        </p>
+        <p>Flour, milk, butter, sugar, yeast, salt.</p>
+      </>
+    ),
+  },
+  {
     title: 'Signora Rizzo’s Salmon Cakes & Herbed Spinach Bake',
     media: {
       kind: 'carousel',
@@ -499,6 +557,68 @@ const menuItems: MenuItem[] = [
         <p>
           Chicken, onions, extra virgin olive oil, apricots, orange, cinnamon,
           mint, turmeric, cumin, raisins, tomato paste, salt, pepper.
+        </p>
+      </>
+    ),
+  },
+  {
+    title: 'Kable’s Fresh Bacon Cheddar Scones ($4 each)',
+    media: {
+      kind: 'image',
+      src: '/baconcheddarscone.png',
+      alt: 'Bacon Cheddar Scones',
+    },
+    description: (
+      <>
+        <p className="text-lg text-red-600 mt-4 font-bold">
+          Hand Made in Kable’s Kitchen
+        </p>
+        <p className="text-lg text-lime-800 mt-4 font-bold">
+          What’s not to love? Savory, flavorful bacon cheesy scones. Perfect for
+          breakfast, a snack or lunch.
+        </p>
+        <p className="mt-4">
+          <b>Directions:</b> Store frozen. Do no thaw. Brush with milk or cream.
+          Bake at 400 degrees F for 20 minutes.
+        </p>
+        <p className="text-lg text-red-600 mt-4 font-bold">
+          Only quality ingredients!!!!
+        </p>
+        <p>
+          Flour, bacon, cheddar cheese, scallion greens, cream, butter, sugar,
+          baking powder, salt.
+        </p>
+      </>
+    ),
+  },
+  {
+    title: 'Kable’s Lemon Blueberry Scones ($4 each)',
+    media: {
+      kind: 'image',
+      src: '/lemonblueberryscone.png',
+      alt: 'Lemon Blueberry Scones',
+    },
+    description: (
+      <>
+        <p className="text-lg text-red-600 mt-4 font-bold">
+          Hand Made in Kable’s Kitchen
+        </p>
+        <p className="text-lg text-lime-800 mt-4 font-bold">
+          Lemony, blueberry goodness. Perfect with tea or coffee. Hand made
+          using only quality ingredients!
+        </p>
+        <p className="mt-4">
+          <b>Directions:</b> Store frozen. Do no thaw. Place on a lined baking
+          sheet (lined with parchment paper or sprayed with cooking spray).
+          Brush with milk or cream. Bake in a preheated 400 degrees F oven for
+          20 minutes. Drizzle the glaze over the top. Enjoy every bite!
+        </p>
+        <p className="text-lg text-red-600 mt-4 font-bold">
+          Only quality ingredients!!!!
+        </p>
+        <p>
+          Flour, sugar, butter, cream, egg, lemon, blueberries, vanilla, baking
+          powder, salt.
         </p>
       </>
     ),
