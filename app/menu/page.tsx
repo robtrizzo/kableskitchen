@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { AutoplayCarousel } from '@/components/ui/autoplay-carousel';
 import { MenuItem } from '@/types/menu';
 import { Fragment } from 'react';
+import { FallbackImage } from '@/components/ui/fallback-image';
 
 const edu_vic_wa_nt_beginner = Edu_VIC_WA_NT_Beginner({ subsets: ['latin'] });
 
@@ -83,7 +84,7 @@ export default async function Page() {
             >
               {item.media.kind === 'image' ? (
                 <div className="max-w-[450px]">
-                  <Image
+                  <FallbackImage
                     src={item.media.src}
                     alt={item.media.alt}
                     width={450}

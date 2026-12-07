@@ -8,11 +8,11 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from '@/components/ui/carousel';
-import Image from 'next/image';
+import { FallbackImage } from './fallback-image';
 
 export function AutoplayCarousel({ images }: Readonly<{ images: string[] }>) {
   const plugin = React.useRef(
-    Autoplay({ delay: 5000, stopOnInteraction: true })
+    Autoplay({ delay: 5000, stopOnInteraction: true }),
   );
 
   return (
@@ -23,7 +23,7 @@ export function AutoplayCarousel({ images }: Readonly<{ images: string[] }>) {
             key={index}
             className="flex items-center justify-center"
           >
-            <Image
+            <FallbackImage
               src={src}
               alt="carousel image"
               width={450}
