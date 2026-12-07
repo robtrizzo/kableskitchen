@@ -36,7 +36,7 @@ export default async function Page() {
             <p
               className={`text-xl ${edu_vic_wa_nt_beginner.className} mt-2 text-center font-semibold italic`}
             >
-              Entrees: $16, Meat Side Dishes: $9, Cakes: $5
+              Entrees: $17, Meat Side Dishes: $10, Cakes: $5
             </p>
             <p
               className={`text-xl text-red-500 mt-2 text-center font-semibold italic`}
